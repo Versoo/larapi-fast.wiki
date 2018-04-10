@@ -9,4 +9,4 @@ Command to create Request in resource directory.
 * Name - Name of Request class
 
 **Options:**
-* --force           Force to create request - overwrite if exists
+* --force           Force to create request, overwrite if exists
