@@ -1,4 +1,4 @@
-###Command: larapi:resource
+### Command: larapi:resource
 
 Command will create full resource directory structure with all basic files. 
 
