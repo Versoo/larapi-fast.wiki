@@ -1,10 +1,10 @@
 #### Command: larapi:model
 
-Command to create Model in resource directory. In defualt it will create 
+Command to create Model in resource directory, using for that a resource name.
 
 `php artisan larapi:model {Resource}`
 
-Sometimes you need create other Model in created before resource directory. You can use name argument for that.
+To create Model in existes resource you can use Name argument. It will be create Model for a resource with your custom name.
 
 `php artisan larapi:model {Resource} {Name}`
 
